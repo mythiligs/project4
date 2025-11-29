@@ -1,0 +1,6 @@
+count() in stream() is a supplier
+while doing tree set we must do comparable 
+
+split on regex:
+String[]arr=sentence.split("[ ,.]");
+sentence="";

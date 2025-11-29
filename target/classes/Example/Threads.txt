@@ -1,0 +1,2 @@
+when i use join--->main thread will be executed when all other threads are executed
+sleep,join are checked exception
